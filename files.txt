@@ -1,0 +1,28 @@
+    files need to download in main folder:
+    winget install Python.Python.3.12
+    winget install -i PostgreSQL.PostgreSQL.17
+    winget install OpenJS.NodeJS.LTS
+    py -3.12 -m venv .venv
+    .venv\Scripts\python -m pip install -r requirements.txt
+    Copy-Item .env.example .env
+    .venv\Scripts\python create_admin.py
+
+    installation in frontend file:
+    Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+    npm install react react-dom react-router-dom
+    npm install -D vite @vitejs/plugin-react tailwindcss @tailwindcss/vite
+
+    installation in backend file:
+    .venv\Scripts\python -m pip install -r requirements.txt
+
+    link for backend:
+    http://localhost:8000/docs
+
+    link for frontend:
+    http://localhost:5173
+
+    to run backend:
+    .venv\Scripts\python -m uvicorn app.main:app --reload
+
+    to run frontend:
+    npm run dev
