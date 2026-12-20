@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.env
+*.onnx
+*.pt
+*.task
+*.tflite
